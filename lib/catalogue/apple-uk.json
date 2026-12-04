@@ -2001,7 +2001,8 @@
             "Space Grey",
             "Natural",
             "Pearl White",
-            "Night Blue"
+            "Night Blue",
+            "Natural (RED)"
           ],
           "specs": [
             {
@@ -2304,7 +2305,862 @@
               ],
               "colors": [
                 "Radiant Gold",
-                "Natural"
+                "Natural",
+                "Natural (RED)"
+              ],
+              "connectivityOptions": {
+                "GPS + Cellular": 0
+              },
+              "sizeOptions": {
+                "42mm": 0,
+                "46mm": 50
+              },
+              "bandOptions": [
+                {
+                  "material": "Rubber",
+                  "style": [
+                    {
+                      "styleName": "Solo Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Black"
+                      ],
+                      "bandSizeOptions": [
+                        "0",
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9"
+                        ],
+                        "46mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Sport Band",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Magenta",
+                        "Black",
+                        "Sand",
+                        "Pale Succulent"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    },
+                    {
+                      "styleName": "Nike Sport Band",
+                      "price": 0,
+                      "bandColor": [
+                        "After Dark Black",
+                        "Pavement Grey",
+                        "Chalk Calm",
+                        "Essential White",
+                        "Green Spark"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "material": "Textile",
+                  "style": [
+                    {
+                      "styleName": "Sport Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Burgundy Plaid",
+                        "Olive",
+                        "Magenta",
+                        "Light Umber Plaid",
+                        "Chambray Blue",
+                        "Limestone",
+                        "Pride Edition",
+                        "Black Unity - Unity Rhythm"
+                      ]
+                    },
+                    {
+                      "styleName": "Magnetic Link",
+                      "price": 50,
+                      "bandColor": [
+                        "Burgundy",
+                        "Midnight",
+                        "Wildflower Blue",
+                        "Camel"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    },
+                    {
+                      "styleName": "Modern Buckle",
+                      "price": 150,
+                      "bandColor": [
+                        "Navy Blue",
+                        "Mulberry",
+                        "Sage",
+                        "Camel"
+                      ],
+                      "bandSizeOptions": [
+                        "Small",
+                        "Medium",
+                        "Large"
+                      ],
+                      "caseSizes": [
+                        "42mm"
+                      ]
+                    },
+                    {
+                      "styleName": "Braided Solo Loop",
+                      "price": 50,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Magenta",
+                        "Black",
+                        "Pride Edition",
+                        "Black Unity - Unity Connection"
+                      ],
+                      "bandSizeOptions": [
+                        "0",
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9"
+                        ],
+                        "46mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Nike Sport Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "After Dark Black",
+                        "Pavement Grey",
+                        "Chalk Calm",
+                        "Essential White",
+                        "Green Spark"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "material": "Stainless Steel",
+                  "style": [
+                    {
+                      "styleName": "Milanese Loop",
+                      "price": 50,
+                      "bandColor": [
+                        "Dark Bronze",
+                        "Radiant Gold",
+                        "Natural"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [],
+                        "46mm": [
+                          "S/M",
+                          "M/L"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Link Bracelet",
+                      "price": 250,
+                      "bandColor": [
+                        "Radiant Gold",
+                        "Natural"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Ceramic Case",
+              "price": 849,
+              "appleCare": [
+                {
+                  "name": "AppleCare+ with Theft and Loss (Monthly)",
+                  "price": 4.99,
+                  "billing": "monthly",
+                  "partNumber": "SH3K3ZM/A"
+                },
+                {
+                  "name": "AppleCare+ with Theft and Loss (Annual)",
+                  "price": 49.99,
+                  "billing": "annual",
+                  "partNumber": "SH3F3ZM/A"
+                }
+              ],
+              "colors": [
+                "Pearl White",
+                "Night Blue"
+              ],
+              "connectivityOptions": {
+                "GPS + Cellular": 0
+              },
+              "sizeOptions": {
+                "42mm": 0,
+                "46mm": 50
+              },
+              "bandOptions": [
+                {
+                  "material": "Rubber",
+                  "style": [
+                    {
+                      "styleName": "Solo Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Black"
+                      ],
+                      "bandSizeOptions": [
+                        "0",
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9"
+                        ],
+                        "46mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Sport Band",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Magenta",
+                        "Black",
+                        "Sand",
+                        "Pale Succulent"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    },
+                    {
+                      "styleName": "Nike Sport Band",
+                      "price": 0,
+                      "bandColor": [
+                        "After Dark Black",
+                        "Pavement Grey",
+                        "Chalk Calm",
+                        "Essential White",
+                        "Green Spark"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "material": "Textile",
+                  "style": [
+                    {
+                      "styleName": "Sport Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Burgundy Plaid",
+                        "Olive",
+                        "Magenta",
+                        "Light Umber Plaid",
+                        "Chambray Blue",
+                        "Limestone",
+                        "Pride Edition",
+                        "Black Unity - Unity Rhythm"
+                      ]
+                    },
+                    {
+                      "styleName": "Magnetic Link",
+                      "price": 50,
+                      "bandColor": [
+                        "Burgundy",
+                        "Midnight",
+                        "Wildflower Blue",
+                        "Camel"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    },
+                    {
+                      "styleName": "Modern Buckle",
+                      "price": 150,
+                      "bandColor": [
+                        "Navy Blue",
+                        "Mulberry",
+                        "Sage",
+                        "Camel"
+                      ],
+                      "bandSizeOptions": [
+                        "Small",
+                        "Medium",
+                        "Large"
+                      ],
+                      "caseSizes": [
+                        "42mm"
+                      ]
+                    },
+                    {
+                      "styleName": "Braided Solo Loop",
+                      "price": 50,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Magenta",
+                        "Black",
+                        "Pride Edition",
+                        "Black Unity - Unity Connection"
+                      ],
+                      "bandSizeOptions": [
+                        "0",
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9"
+                        ],
+                        "46mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Nike Sport Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "After Dark Black",
+                        "Pavement Grey",
+                        "Chalk Calm",
+                        "Essential White",
+                        "Green Spark"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "material": "Stainless Steel",
+                  "style": [
+                    {
+                      "styleName": "Milanese Loop",
+                      "price": 50,
+                      "bandColor": [
+                        "Dark Bronze",
+                        "Radiant Gold",
+                        "Natural"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [],
+                        "46mm": [
+                          "S/M",
+                          "M/L"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Link Bracelet",
+                      "price": 250,
+                      "bandColor": [
+                        "Radiant Gold",
+                        "Natural"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Apple Watch Series 12 GPS + Cellular, 42mm Natural Titanium Case with Sport Band (RED) - S/M": {
+          "displayName": "Apple Watch Series 12 GPS + Cellular, 42mm Natural Titanium Case with Sport Band (RED) - S/M",
+          "colors": [
+            "Dark Bronze",
+            "Light Gold",
+            "Radiant Gold",
+            "Black",
+            "Space Grey",
+            "Natural",
+            "Pearl White",
+            "Night Blue",
+            "Natural (RED)"
+          ],
+          "specs": [
+            {
+              "name": "Aluminium Case",
+              "price": 369,
+              "appleCare": [
+                {
+                  "name": "AppleCare+ with Theft and Loss (Monthly)",
+                  "price": 4.99,
+                  "billing": "monthly",
+                  "partNumber": "SH3K3ZM/A"
+                },
+                {
+                  "name": "AppleCare+ with Theft and Loss (Annual)",
+                  "price": 49.99,
+                  "billing": "annual",
+                  "partNumber": "SH3F3ZM/A"
+                }
+              ],
+              "colors": [
+                "Dark Bronze",
+                "Light Gold",
+                "Black",
+                "Space Grey"
+              ],
+              "connectivityOptions": {
+                "GPS": 0,
+                "GPS + Cellular": 100
+              },
+              "sizeOptions": {
+                "42mm": 0,
+                "46mm": 50
+              },
+              "bandOptions": [
+                {
+                  "material": "Rubber",
+                  "style": [
+                    {
+                      "styleName": "Solo Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Black"
+                      ],
+                      "bandSizeOptions": [
+                        "0",
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9"
+                        ],
+                        "46mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Sport Band",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Magenta",
+                        "Black",
+                        "Sand",
+                        "Pale Succulent"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    },
+                    {
+                      "styleName": "Nike Sport Band",
+                      "price": 0,
+                      "bandColor": [
+                        "After Dark Black",
+                        "Pavement Grey",
+                        "Chalk Calm",
+                        "Essential White",
+                        "Green Spark"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "material": "Textile",
+                  "style": [
+                    {
+                      "styleName": "Sport Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "Burgundy",
+                        "Burgundy Plaid",
+                        "Olive",
+                        "Magenta",
+                        "Light Umber Plaid",
+                        "Chambray Blue",
+                        "Limestone",
+                        "Pride Edition",
+                        "Black Unity - Unity Rhythm"
+                      ]
+                    },
+                    {
+                      "styleName": "Magnetic Link",
+                      "price": 50,
+                      "bandColor": [
+                        "Burgundy",
+                        "Midnight",
+                        "Wildflower Blue",
+                        "Camel"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ]
+                    },
+                    {
+                      "styleName": "Modern Buckle",
+                      "price": 150,
+                      "bandColor": [
+                        "Navy Blue",
+                        "Mulberry",
+                        "Sage",
+                        "Camel"
+                      ],
+                      "bandSizeOptions": [
+                        "Small",
+                        "Medium",
+                        "Large"
+                      ],
+                      "caseSizes": [
+                        "42mm"
+                      ]
+                    },
+                    {
+                      "styleName": "Braided Solo Loop",
+                      "price": 50,
+                      "bandColor": [
+                        "Burgundy",
+                        "Olive",
+                        "Navy Blue",
+                        "Wildflower Blue",
+                        "Magenta",
+                        "Black",
+                        "Pride Edition",
+                        "Black Unity - Unity Connection"
+                      ],
+                      "bandSizeOptions": [
+                        "0",
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9"
+                        ],
+                        "46mm": [
+                          "0",
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Nike Sport Loop",
+                      "price": 0,
+                      "bandColor": [
+                        "After Dark Black",
+                        "Pavement Grey",
+                        "Chalk Calm",
+                        "Essential White",
+                        "Green Spark"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "material": "Stainless Steel",
+                  "style": [
+                    {
+                      "styleName": "Milanese Loop",
+                      "price": 50,
+                      "bandColor": [
+                        "Dark Bronze",
+                        "Radiant Gold",
+                        "Natural"
+                      ],
+                      "bandSizeOptions": [
+                        "S/M",
+                        "M/L"
+                      ],
+                      "bandSizesByCase": {
+                        "42mm": [],
+                        "46mm": [
+                          "S/M",
+                          "M/L"
+                        ]
+                      }
+                    },
+                    {
+                      "styleName": "Link Bracelet",
+                      "price": 250,
+                      "bandColor": [
+                        "Radiant Gold",
+                        "Natural"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Titanium Case",
+              "price": 649,
+              "appleCare": [
+                {
+                  "name": "AppleCare+ with Theft and Loss (Monthly)",
+                  "price": 4.99,
+                  "billing": "monthly",
+                  "partNumber": "SH3K3ZM/A"
+                },
+                {
+                  "name": "AppleCare+ with Theft and Loss (Annual)",
+                  "price": 49.99,
+                  "billing": "annual",
+                  "partNumber": "SH3F3ZM/A"
+                }
+              ],
+              "colors": [
+                "Radiant Gold",
+                "Natural",
+                "Natural (RED)"
               ],
               "connectivityOptions": {
                 "GPS + Cellular": 0
